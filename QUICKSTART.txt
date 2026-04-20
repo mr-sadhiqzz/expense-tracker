@@ -1,0 +1,80 @@
+#!/usr/bin/env node
+
+# ⚡ QUICK START - Expense Tracker
+# Follow these 5 steps to get your app running!
+
+## STEP 1️⃣: CREATE SUPABASE ACCOUNT
+→ Visit https://supabase.com
+→ Sign up (free)
+→ Create a new project
+→ Copy your Project URL and Anon Key
+
+## STEP 2️⃣: CREATE DATABASE TABLE
+→ In Supabase, go to SQL Editor
+→ Run this SQL:
+
+CREATE TABLE expenses (
+  id BIGSERIAL PRIMARY KEY,
+  title TEXT NOT NULL,
+  amount DECIMAL(10,2) NOT NULL,
+  category TEXT NOT NULL,
+  date DATE NOT NULL,
+  created_at TIMESTAMP DEFAULT NOW()
+);
+
+## STEP 3️⃣: GET YOUR API CREDENTIALS
+→ Go to: Supabase Settings → API
+→ Find:
+  • Project URL → NEXT_PUBLIC_SUPABASE_URL
+  • anon (public) key → NEXT_PUBLIC_SUPABASE_ANON_KEY
+
+## STEP 4️⃣: UPDATE .env.local
+→ Open file: my-app/.env.local
+→ Replace with your actual values:
+
+NEXT_PUBLIC_SUPABASE_URL=your_project_url_here
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_anon_key_here
+
+⚠️ Save the file! This is required for the app to work.
+
+## STEP 5️⃣: RUN THE APP
+→ Open terminal
+→ Run these commands:
+
+cd my-app
+npm install
+npm run dev
+
+→ Open browser: http://localhost:3000
+
+## 🎉 YOU'RE DONE!
+
+Your Expense Tracker is now running!
+
+Features available:
+✅ Add expenses with title, amount, category, date
+✅ View all expenses in beautiful cards
+✅ Delete expenses with confirmation
+✅ See summary (total, count, average)
+✅ Category breakdown by spending
+✅ Responsive on mobile and desktop
+
+## 📚 DOCUMENTATION
+
+For more details, see:
+→ README.md - Full feature documentation
+→ SETUP_GUIDE.md - Detailed setup instructions
+→ BUILD_SUMMARY.md - What was built and why
+
+## 🆘 HAVING ISSUES?
+
+1. Did you copy your Supabase credentials correctly?
+2. Did you create the expenses table in Supabase?
+3. Did you restart the dev server after updating .env.local?
+4. Check the browser console (F12) for error messages
+
+For more help, see SETUP_GUIDE.md → Troubleshooting section
+
+---
+
+Happy expense tracking! 💰
